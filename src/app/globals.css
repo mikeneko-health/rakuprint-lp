@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+/* 全体 80% 縮小: 1rem = 12.8px（標準 16px の 80%）。
+   rem ベースのフォント・padding・gap・margin が一括で縮む。
+   px ベースの大きな装飾（card-visual / pack-visual / bead-rod）は個別に下で調整。 */
+html {
+  font-size: 80%;
+}
+
 :root {
   --primary-red: #FF0066;
   --primary-blue: #0066FF;
@@ -142,7 +149,7 @@ body {
 
 .bead-rod {
   width: 4px;
-  height: 180px;
+  height: 144px;
   background: var(--black);
   position: relative;
 }
@@ -1158,7 +1165,7 @@ body {
 }
 
 .card-visual {
-  height: 150px;
+  height: 120px;
   background: var(--primary-blue);
   display: flex;
   align-items: center;
@@ -2250,7 +2257,7 @@ body {
 
 .pack-visual {
   position: relative;
-  height: 165px;
+  height: 132px;
   background: var(--accent-turquoise);
   display: flex;
   align-items: center;
@@ -3217,7 +3224,7 @@ body {
 
 .pack-visual {
   position: relative;
-  height: 165px;
+  height: 132px;
   background: var(--accent-turquoise);
   display: flex;
   align-items: center;
