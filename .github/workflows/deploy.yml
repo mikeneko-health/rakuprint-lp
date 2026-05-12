@@ -16,6 +16,10 @@ permissions:
   pages: write
   id-token: write
 
+# JavaScript ベースの actions を Node.js 24 で実行（Node 20 デプリ対応、2026-06-02 以降の必須化に先行）
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -26,7 +30,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"   # ビルド用 Node は LTS の 22（旧 20 は 2026-09 廃止予定）
           cache: "npm"
 
       - name: Setup Pages
